@@ -1,17 +1,17 @@
 # Backlog de implementación priorizado
 
-Versión 1.0 · 2026-11-29. Prioridad por dependencias, no por nuevas propuestas.
+Versión 1.1 · 2026-11-29. Detalle operativo de I1; línea base de producto sin cambios. Prioridad por dependencias, no por nuevas propuestas.
 E = ingeniería/producto; J = Laura/jurídica; A = ambos.
 Estados: listo, detalle técnico, validación jurídica, implementación posterior.
 P0 = siguiente entrega; P1 = dependencias siguientes; P2 = posterior al núcleo.
 
 | ID | Prioridad / incremento | Trabajo concreto | Dueño | Depende de / salida verificable | Estado inicial |
 | --- | --- | --- | --- | --- | --- |
-| LT-ENV-001 | P0 / habilitante I1 | Restablecer ejecución local de Vitest por binding nativo de Rolldown ausente | E | Restaurar pruebas sin alterar decisiones del producto; preservar lockfile salvo justificación técnica | Incidencia observada en el original; build verificado satisfactoriamente |
-| LT-I1-001 | P0 / I1 | Contrato y motor puro de diagnóstico/checklist | E | Línea base; pruebas de ramas, unknown y limpieza; [SPEC](../specs/task-i1-001.md) | Listo para implementar con fixtures sintéticos |
-| LT-I1-002 | P0 / I1 | Completar redacción/opciones y matriz de requisitos sobre las 11 preguntas | J | Catálogo funcional existente; versión revisada con criterios de cada rama | Validación jurídica, no reelección del flujo |
-| LT-I1-003 | P0 / I1 | UI accesible de diagnóstico y resultado | E | 001; 002 para publicación; navegación teclado y mensajes claros | Implementación |
-| LT-I1-004 | P0 / I1 | Aceptación del recorrido sintético | A | 001–003; resultados firmados y cero captura de PII | Implementación |
+| LT-ENV-001 | P0 / habilitante I1 | Restablecer ejecución local de Vitest por binding nativo de Rolldown ausente | E | Restaurar pruebas sin alterar decisiones del producto; preservar lockfile salvo justificación técnica | Listo; fallo reproducido en revisión de inicio I1; lint/typecheck/build pasan |
+| LT-I1-001 | P0 / I1 | Contrato y motor puro de diagnóstico/checklist | E | Línea base; pruebas de ramas, unknown y limpieza; [SPEC](../specs/task-i1-001.md) | Especificado en 001-A/B/C; pendiente de implementación |
+| LT-I1-002 | P0 / I1 | Completar redacción/opciones y matriz de requisitos sobre las 11 preguntas | J | Catálogo funcional existente; versión revisada con criterios de cada rama | 002-A/B listas para Laura; 002-C pendiente de sus entregas |
+| LT-I1-003 | P0 / I1 | UI accesible de diagnóstico y resultado | E | 001; 002 para publicación; navegación teclado y mensajes claros | Especificado en 003-A/B/C; pendiente |
+| LT-I1-004 | P0 / I1 | Aceptación del recorrido sintético | A | 001–003; resultados firmados y cero captura de PII | Especificado en 004-A/B; pendiente |
 | LT-I2-001 | P1 / I2 | Expediente, revisiones y migraciones PostgreSQL | E | I1; modelo de datos y aislamiento entre casos | Detalle técnico |
 | LT-I2-002 | P1 / I2 | Autenticación, roles y almacenamiento privado | E | 001; pruebas de acceso a archivos/expedientes ajenos | Implementación |
 | LT-I2-003 | P1 / I2 | Política de tratamiento, proveedor, retención y consentimiento | J + E | Requisitos de seguridad; revisión y pruebas de eliminación/recuperación | Validación jurídica |
@@ -53,3 +53,29 @@ Implementación + pruebas pertinentes + revisión de alcance + documentación/ve
 Si la funcionalidad tiene contenido jurídico, agregar aprobación de Laura sobre artefacto exacto.
 Registrar métricas con muestra y limitaciones. No interpretar «funciona en un caso» como validación
 para producción ni una firma de catálogo como aprobación de todos los expedientes.
+
+## Tablero operativo de I1
+
+Desglose y SPEC operativa: [ejecución de I1](increment-01-execution.md).
+Sufijos subordinados a los IDs existentes; no cambian prioridades ni alcance.
+Estado a 2026-11-29: especificación preparada; ninguna implementación iniciada.
+
+| ID | Dueño | Depende de | Estado actual |
+| --- | --- | --- | --- |
+| LT-ENV-001 | E | Ninguna | Listo; fallo de Vitest reproducido |
+| LT-I1-001-A | E | ENV-001 para validar/cerrar | Listo para iniciar tras entorno |
+| LT-I1-001-B | E | 001-A revisada | Pendiente de dependencia |
+| LT-I1-001-C | E | 001-A/B revisadas | Pendiente de dependencia |
+| LT-I1-002-A | J | Catálogo existente | Listo para revisión de Laura |
+| LT-I1-002-B | J | Catálogo existente | Listo para revisión de Laura |
+| LT-I1-002-C | J | 002-A/B; ratificación con 003-C | Pendiente de contenido |
+| LT-I1-003-A | E | 001-A; 001-B para integración | Pendiente de contrato |
+| LT-I1-003-B | E | 001-C y 003-A | Pendiente de dependencia |
+| LT-I1-003-C | E + J | 003-B y 002-C; ratificación final | Pendiente de aprobación jurídica |
+| LT-I1-004-A | E | 001 y 003-B; cierre sobre 003-C | Pendiente de recorrido |
+| LT-I1-004-B | A | 002-C, 003-C y 004-A | Pendiente de aceptación conjunta |
+
+Actualizar aquí estado, commit/reporte y bloqueos al entregar cada subtarea.
+Terminar A/B/C cierra el padre solo cuando sus criterios y revisión estén completos.
+La [inspección actual](increment-01-inspection.md) y la
+[ficha jurídica](../legal/i1-content-review.md) sustentan el arranque.
