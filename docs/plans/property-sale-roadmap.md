@@ -60,5 +60,7 @@ necesarias, defectos pendientes y decisión conjunta de aceptación. Ningún def
 abierto puede ocultarse bajo un promedio. Las cifras 6 h→1,5 h y 75 % son hipótesis;
 los umbrales operativos son ≤45 min humanos y ≥60 % de reducción, medidos con igual alcance.
 
-Primera tarea ejecutable: [LT-I1-001](../specs/task-i1-001.md). No reabrir elección del flujo,
+Desglose operativo: [ejecución de I1](increment-01-execution.md), con LT-ENV-001 como
+prerrequisito de pruebas y LT-I1-001-A/B/C como primeras entregas del motor.
+Primera tarea de producto: [LT-I1-001](../specs/task-i1-001.md). No reabrir elección del flujo,
 stack, entidades, reglas, niveles ni secuencia; completar detalle y construir.

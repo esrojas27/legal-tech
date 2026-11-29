@@ -2,7 +2,9 @@
 
 Versión 1.0 · Primera tarea técnica recomendada · I1 — Digitalización del proceso.
 Responsable: ingeniería. Colaboración jurídica: Laura, LT-I1-002.
-Estado: especificada, lista para implementar; **no implementada en esta misión**.
+Estado: especificada; implementación pendiente. Ejecutar las subtareas 001-A/B/C del
+[plan de ejecución I1](../plans/increment-01-execution.md), que detalla contratos,
+semántica, encargos y DoD sin sustituir AC01–AC12.
 
 Prerrequisito de entorno: resolver LT-ENV-001, el binding nativo ausente de Vitest registrado
 en el reporte del traslado al original. El build del original pasó; AC12 exige también pruebas satisfactorias.

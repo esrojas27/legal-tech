@@ -20,6 +20,9 @@ Comenzar por [línea base v1.0](docs/product/product-baseline-v1.md): trazabilid
 | [Roadmap](docs/plans/property-sale-roadmap.md) | Siete incrementos y aceptación |
 | [Backlog](docs/plans/implementation-backlog.md) | Prioridades, dependencias y responsables |
 | [Primera tarea LT-I1-001](docs/specs/task-i1-001.md) | Contrato y motor de diagnóstico/checklist |
+| [Ejecución de I1](docs/plans/increment-01-execution.md) | Subtareas, encargos Codex, aceptación, DoD y paralelismo |
+| [Ficha para Laura](docs/legal/i1-content-review.md) | Preguntas, requisitos y resultados por revisar |
+| [Inspección de inicio I1](docs/plans/increment-01-inspection.md) | Estado actual y comprobaciones ejecutadas |
 | [Reporte de formalización](docs/plans/baseline-v1-report.md) | Inspección, discrepancias y verificaciones |
 
 Catálogos declarativos: [workflow](legal/workflows/property-sale/v1.json), [22 reglas](legal/rules/property-sale/v1.json), [17 familias de cláusulas](legal/clauses/property-sale/v1.json).
@@ -27,7 +30,7 @@ Su alcance funcional está aprobado. La ejecución de producción está deshabil
 
 ## Estado real
 
-TASK-001 aporta Next.js App Router, TypeScript, Tailwind, ESLint, Vitest, página «En preparación» y módulos reservados catalog, form-engine, document-engine y entitlements. Todavía no hay formularios funcionales, autenticación, persistencia, cargas, IA, validaciones, exportación ni pagos. La misión actual incorpora documentación y configuraciones, sin habilitar nuevas funciones.
+TASK-001 aporta Next.js App Router, TypeScript, Tailwind, ESLint, Vitest, página «En preparación» y módulos reservados catalog, form-engine, document-engine y entitlements. Todavía no hay formularios funcionales, autenticación, persistencia, cargas, IA, validaciones, exportación ni pagos. La etapa de ejecución tiene tareas especificadas; aún no se ha implementado I1. Lint, typecheck y build pasan en la revisión actual; Vitest sigue bloqueado por el binding de Rolldown (LT-ENV-001).
 
 La arquitectura aprobada incorpora PostgreSQL y archivos privados para expedientes autenticados; conserva diagnóstico inicial anónimo. La interfaz actual se preserva y se actualizará dentro de I1. No confundir capacidades futuras con código disponible.
 
@@ -53,6 +56,6 @@ Después de build, npm start sirve producción; npm run test:watch mantiene las 
 
 ## Trabajo futuro
 
-Leer AGENTS.md y la SPEC de la tarea antes de modificar código. Ingeniería construye; Laura define y aprueba criterios y contenido jurídico. El siguiente trabajo es LT-I1-001, dentro de I1. No adelantar I2–I7 ni usar documentos personales como fixtures.
+Leer AGENTS.md y la SPEC de la tarea antes de modificar código. Ingeniería construye; Laura define y aprueba criterios y contenido jurídico. El siguiente encargo es LT-ENV-001 y luego LT-I1-001-A, dentro de I1; Laura puede desarrollar LT-I1-002-A/B en paralelo. Usar el plan de ejecución y revisar cada entrega antes de avanzar a sus dependientes. No adelantar I2–I7 ni usar documentos personales como fixtures.
 
 legaltech_onepager.md y MVP_INCREMENTOS.md se conservan como históricos. Sus verticales, niveles y secuencia no sustituyen la línea base v1.0. Los documentos de TASK-001 describen una entrega histórica. No volver a elegir primer flujo, stack, persistencia, niveles ni las 22 reglas.
