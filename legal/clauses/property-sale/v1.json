@@ -1,0 +1,518 @@
+{
+  "schemaVersion": "1.0.0",
+  "version": "1.0.0",
+  "baselineVersion": "1.0",
+  "approvedProductDate": "2026-11-29",
+  "jurisdiction": "CO",
+  "functionalStatus": "approved",
+  "technicalStatus": "specified_not_implemented",
+  "legalApproval": {
+    "status": "pending",
+    "approvedBy": null,
+    "approvedAt": null,
+    "artifactHash": null
+  },
+  "execution": {
+    "enabled": false,
+    "productionReady": false
+  },
+  "source": {
+    "baseline": "docs/product/product-baseline-v1.md",
+    "proposalMessageId": "c28b83de-a19c-4aff-9767-5d0d65308b24",
+    "approvalDate": "2026-11-29",
+    "baselinePoints": [
+      "B05",
+      "B06",
+      "B07"
+    ]
+  },
+  "id": "property-sale-clauses",
+  "expectedClauseFamilyCount": 17,
+  "missingTextPolicy": "block_final_generation",
+  "clauses": [
+    {
+      "id": "CLA-001",
+      "version": "1.0.0",
+      "name": "Comparecientes",
+      "behavior": "Dinámica según partes y representación",
+      "functionalStatus": "approved",
+      "text": null,
+      "variables": [],
+      "inclusionCondition": null,
+      "legalApproval": {
+        "status": "pending",
+        "approvedBy": null,
+        "approvedAt": null,
+        "artifactHash": null
+      },
+      "execution": {
+        "enabled": false
+      },
+      "variants": [],
+      "validationRequirements": [
+        "approved_text",
+        "typed_variables",
+        "approved_inclusion_condition",
+        "expected_output_cases",
+        "professional_approval_of_exact_version"
+      ]
+    },
+    {
+      "id": "CLA-002",
+      "version": "1.0.0",
+      "name": "Objeto",
+      "behavior": "Según inmueble y porcentaje transferido",
+      "functionalStatus": "approved",
+      "text": null,
+      "variables": [],
+      "inclusionCondition": null,
+      "legalApproval": {
+        "status": "pending",
+        "approvedBy": null,
+        "approvedAt": null,
+        "artifactHash": null
+      },
+      "execution": {
+        "enabled": false
+      },
+      "variants": [],
+      "validationRequirements": [
+        "approved_text",
+        "typed_variables",
+        "approved_inclusion_condition",
+        "expected_output_cases",
+        "professional_approval_of_exact_version"
+      ]
+    },
+    {
+      "id": "CLA-003",
+      "version": "1.0.0",
+      "name": "Exclusión del parqueadero",
+      "behavior": "Condicional",
+      "functionalStatus": "approved",
+      "text": null,
+      "variables": [],
+      "inclusionCondition": null,
+      "legalApproval": {
+        "status": "pending",
+        "approvedBy": null,
+        "approvedAt": null,
+        "artifactHash": null
+      },
+      "execution": {
+        "enabled": false
+      },
+      "variants": [],
+      "validationRequirements": [
+        "approved_text",
+        "typed_variables",
+        "approved_inclusion_condition",
+        "expected_output_cases",
+        "professional_approval_of_exact_version"
+      ]
+    },
+    {
+      "id": "CLA-004",
+      "version": "1.0.0",
+      "name": "Cabida y linderos",
+      "behavior": "Extraída de títulos antecedentes",
+      "functionalStatus": "approved",
+      "text": null,
+      "variables": [],
+      "inclusionCondition": null,
+      "legalApproval": {
+        "status": "pending",
+        "approvedBy": null,
+        "approvedAt": null,
+        "artifactHash": null
+      },
+      "execution": {
+        "enabled": false
+      },
+      "variants": [],
+      "validationRequirements": [
+        "approved_text",
+        "typed_variables",
+        "approved_inclusion_condition",
+        "expected_output_cases",
+        "professional_approval_of_exact_version"
+      ]
+    },
+    {
+      "id": "CLA-005",
+      "version": "1.0.0",
+      "name": "Identificación catastral",
+      "behavior": "Dinámica, con validaciones",
+      "functionalStatus": "approved",
+      "text": null,
+      "variables": [],
+      "inclusionCondition": null,
+      "legalApproval": {
+        "status": "pending",
+        "approvedBy": null,
+        "approvedAt": null,
+        "artifactHash": null
+      },
+      "execution": {
+        "enabled": false
+      },
+      "variants": [],
+      "validationRequirements": [
+        "approved_text",
+        "typed_variables",
+        "approved_inclusion_condition",
+        "expected_output_cases",
+        "professional_approval_of_exact_version"
+      ]
+    },
+    {
+      "id": "CLA-006",
+      "version": "1.0.0",
+      "name": "Propiedad horizontal",
+      "behavior": "Condicional",
+      "functionalStatus": "approved",
+      "text": null,
+      "variables": [],
+      "inclusionCondition": null,
+      "legalApproval": {
+        "status": "pending",
+        "approvedBy": null,
+        "approvedAt": null,
+        "artifactHash": null
+      },
+      "execution": {
+        "enabled": false
+      },
+      "variants": [],
+      "validationRequirements": [
+        "approved_text",
+        "typed_variables",
+        "approved_inclusion_condition",
+        "expected_output_cases",
+        "professional_approval_of_exact_version"
+      ]
+    },
+    {
+      "id": "CLA-007",
+      "version": "1.0.0",
+      "name": "Tradición",
+      "behavior": "Generada a partir de eventos registrales",
+      "functionalStatus": "approved",
+      "text": null,
+      "variables": [],
+      "inclusionCondition": null,
+      "legalApproval": {
+        "status": "pending",
+        "approvedBy": null,
+        "approvedAt": null,
+        "artifactHash": null
+      },
+      "execution": {
+        "enabled": false
+      },
+      "variants": [],
+      "validationRequirements": [
+        "approved_text",
+        "typed_variables",
+        "approved_inclusion_condition",
+        "expected_output_cases",
+        "professional_approval_of_exact_version"
+      ]
+    },
+    {
+      "id": "CLA-008",
+      "version": "1.0.0",
+      "name": "Precio y forma de pago",
+      "behavior": "Según condiciones comerciales; variantes total, parcial y pendiente",
+      "functionalStatus": "approved",
+      "text": null,
+      "variables": [],
+      "inclusionCondition": null,
+      "legalApproval": {
+        "status": "pending",
+        "approvedBy": null,
+        "approvedAt": null,
+        "artifactHash": null
+      },
+      "execution": {
+        "enabled": false
+      },
+      "variants": [
+        {
+          "id": "paid",
+          "version": "1.0.0",
+          "text": null,
+          "condition": null,
+          "legalApprovalStatus": "pending",
+          "enabled": false
+        },
+        {
+          "id": "partial",
+          "version": "1.0.0",
+          "text": null,
+          "condition": null,
+          "legalApprovalStatus": "pending",
+          "enabled": false
+        },
+        {
+          "id": "pending",
+          "version": "1.0.0",
+          "text": null,
+          "condition": null,
+          "legalApprovalStatus": "pending",
+          "enabled": false
+        }
+      ],
+      "validationRequirements": [
+        "approved_text",
+        "typed_variables",
+        "approved_inclusion_condition",
+        "expected_output_cases",
+        "professional_approval_of_exact_version"
+      ]
+    },
+    {
+      "id": "CLA-009",
+      "version": "1.0.0",
+      "name": "Declaración del precio real",
+      "behavior": "Obligatoria según regla jurídica aplicable",
+      "functionalStatus": "approved",
+      "text": null,
+      "variables": [],
+      "inclusionCondition": null,
+      "legalApproval": {
+        "status": "pending",
+        "approvedBy": null,
+        "approvedAt": null,
+        "artifactHash": null
+      },
+      "execution": {
+        "enabled": false
+      },
+      "variants": [],
+      "validationRequirements": [
+        "approved_text",
+        "typed_variables",
+        "approved_inclusion_condition",
+        "expected_output_cases",
+        "professional_approval_of_exact_version"
+      ]
+    },
+    {
+      "id": "CLA-010",
+      "version": "1.0.0",
+      "name": "Estado jurídico y saneamiento",
+      "behavior": "Según situación del inmueble",
+      "functionalStatus": "approved",
+      "text": null,
+      "variables": [],
+      "inclusionCondition": null,
+      "legalApproval": {
+        "status": "pending",
+        "approvedBy": null,
+        "approvedAt": null,
+        "artifactHash": null
+      },
+      "execution": {
+        "enabled": false
+      },
+      "variants": [],
+      "validationRequirements": [
+        "approved_text",
+        "typed_variables",
+        "approved_inclusion_condition",
+        "expected_output_cases",
+        "professional_approval_of_exact_version"
+      ]
+    },
+    {
+      "id": "CLA-011",
+      "version": "1.0.0",
+      "name": "Entrega material",
+      "behavior": "Según fecha y condiciones acordadas",
+      "functionalStatus": "approved",
+      "text": null,
+      "variables": [],
+      "inclusionCondition": null,
+      "legalApproval": {
+        "status": "pending",
+        "approvedBy": null,
+        "approvedAt": null,
+        "artifactHash": null
+      },
+      "execution": {
+        "enabled": false
+      },
+      "variants": [],
+      "validationRequirements": [
+        "approved_text",
+        "typed_variables",
+        "approved_inclusion_condition",
+        "expected_output_cases",
+        "professional_approval_of_exact_version"
+      ]
+    },
+    {
+      "id": "CLA-012",
+      "version": "1.0.0",
+      "name": "Impuestos y administración",
+      "behavior": "Según responsabilidades pactadas",
+      "functionalStatus": "approved",
+      "text": null,
+      "variables": [],
+      "inclusionCondition": null,
+      "legalApproval": {
+        "status": "pending",
+        "approvedBy": null,
+        "approvedAt": null,
+        "artifactHash": null
+      },
+      "execution": {
+        "enabled": false
+      },
+      "variants": [],
+      "validationRequirements": [
+        "approved_text",
+        "typed_variables",
+        "approved_inclusion_condition",
+        "expected_output_cases",
+        "professional_approval_of_exact_version"
+      ]
+    },
+    {
+      "id": "CLA-013",
+      "version": "1.0.0",
+      "name": "Gastos y tributos",
+      "behavior": "Según distribución acordada",
+      "functionalStatus": "approved",
+      "text": null,
+      "variables": [],
+      "inclusionCondition": null,
+      "legalApproval": {
+        "status": "pending",
+        "approvedBy": null,
+        "approvedAt": null,
+        "artifactHash": null
+      },
+      "execution": {
+        "enabled": false
+      },
+      "variants": [],
+      "validationRequirements": [
+        "approved_text",
+        "typed_variables",
+        "approved_inclusion_condition",
+        "expected_output_cases",
+        "professional_approval_of_exact_version"
+      ]
+    },
+    {
+      "id": "CLA-014",
+      "version": "1.0.0",
+      "name": "Afectación a vivienda familiar",
+      "behavior": "Según situación de las partes",
+      "functionalStatus": "approved",
+      "text": null,
+      "variables": [],
+      "inclusionCondition": null,
+      "legalApproval": {
+        "status": "pending",
+        "approvedBy": null,
+        "approvedAt": null,
+        "artifactHash": null
+      },
+      "execution": {
+        "enabled": false
+      },
+      "variants": [],
+      "validationRequirements": [
+        "approved_text",
+        "typed_variables",
+        "approved_inclusion_condition",
+        "expected_output_cases",
+        "professional_approval_of_exact_version"
+      ]
+    },
+    {
+      "id": "CLA-015",
+      "version": "1.0.0",
+      "name": "Origen de recursos",
+      "behavior": "Según declaraciones requeridas",
+      "functionalStatus": "approved",
+      "text": null,
+      "variables": [],
+      "inclusionCondition": null,
+      "legalApproval": {
+        "status": "pending",
+        "approvedBy": null,
+        "approvedAt": null,
+        "artifactHash": null
+      },
+      "execution": {
+        "enabled": false
+      },
+      "variants": [],
+      "validationRequirements": [
+        "approved_text",
+        "typed_variables",
+        "approved_inclusion_condition",
+        "expected_output_cases",
+        "professional_approval_of_exact_version"
+      ]
+    },
+    {
+      "id": "CLA-016",
+      "version": "1.0.0",
+      "name": "Aceptación",
+      "behavior": "Estándar",
+      "functionalStatus": "approved",
+      "text": null,
+      "variables": [],
+      "inclusionCondition": null,
+      "legalApproval": {
+        "status": "pending",
+        "approvedBy": null,
+        "approvedAt": null,
+        "artifactHash": null
+      },
+      "execution": {
+        "enabled": false
+      },
+      "variants": [],
+      "validationRequirements": [
+        "approved_text",
+        "typed_variables",
+        "approved_inclusion_condition",
+        "expected_output_cases",
+        "professional_approval_of_exact_version"
+      ]
+    },
+    {
+      "id": "CLA-017",
+      "version": "1.0.0",
+      "name": "Representación mediante poder",
+      "behavior": "Condicional",
+      "functionalStatus": "approved",
+      "text": null,
+      "variables": [],
+      "inclusionCondition": null,
+      "legalApproval": {
+        "status": "pending",
+        "approvedBy": null,
+        "approvedAt": null,
+        "artifactHash": null
+      },
+      "execution": {
+        "enabled": false
+      },
+      "variants": [],
+      "validationRequirements": [
+        "approved_text",
+        "typed_variables",
+        "approved_inclusion_condition",
+        "expected_output_cases",
+        "professional_approval_of_exact_version"
+      ]
+    }
+  ]
+}

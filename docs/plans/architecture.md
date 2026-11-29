@@ -1,5 +1,7 @@
 # PLAN técnico — base del monolito modular
 
+> Histórico de TASK-001. La arquitectura vigente está en [system-architecture.md](../architecture/system-architecture.md), y la secuencia vigente en [property-sale-roadmap.md](property-sale-roadmap.md). Desde 2026-11-29 el primer flujo y la persistencia ya están aprobados; las tareas de elegirlos descritas abajo no deben reabrirse.
+
 Una aplicación Next.js. src/app contiene rutas y composición; src/components contiene presentación; src/modules contiene contratos y lógica de dominio independiente de React y HTTP.
 
 | Módulo | Responsabilidad futura |

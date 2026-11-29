@@ -1,0 +1,574 @@
+{
+  "schemaVersion": "1.0.0",
+  "version": "1.0.0",
+  "baselineVersion": "1.0",
+  "approvedProductDate": "2026-11-29",
+  "jurisdiction": "CO",
+  "functionalStatus": "approved",
+  "technicalStatus": "specified_not_implemented",
+  "legalApproval": {
+    "status": "pending",
+    "approvedBy": null,
+    "approvedAt": null,
+    "artifactHash": null
+  },
+  "execution": {
+    "enabled": false,
+    "productionReady": false
+  },
+  "source": {
+    "baseline": "docs/product/product-baseline-v1.md",
+    "proposalMessageId": "c28b83de-a19c-4aff-9767-5d0d65308b24",
+    "approvalDate": "2026-11-29",
+    "baselinePoints": [
+      "B02",
+      "B03",
+      "B07",
+      "B10",
+      "B13",
+      "B14"
+    ]
+  },
+  "id": "property-sale",
+  "description": "Definición funcional del flujo integral; configuración declarativa no ejecutable en producción.",
+  "technicalDerivation": "IDs, opciones, guardas y condiciones son formalización técnica; no criterios jurídicos aprobados.",
+  "initialState": "DIAGNOSIS",
+  "finalStates": [
+    "COMPLETED"
+  ],
+  "states": [
+    {
+      "id": "DIAGNOSIS",
+      "label": "Diagnóstico inicial"
+    },
+    {
+      "id": "DOCUMENTS_PENDING",
+      "label": "Documentación pendiente"
+    },
+    {
+      "id": "DOCUMENT_PROCESSING",
+      "label": "Procesamiento documental"
+    },
+    {
+      "id": "LEGAL_VALIDATION",
+      "label": "Validaciones jurídicas"
+    },
+    {
+      "id": "DRAFT_GENERATION",
+      "label": "Generación de borrador"
+    },
+    {
+      "id": "LAWYER_REVIEW",
+      "label": "Revisión del abogado"
+    },
+    {
+      "id": "PERSONALIZED_ADVICE",
+      "label": "Asesoría personalizada"
+    },
+    {
+      "id": "APPROVED_PACKAGE",
+      "label": "Paquete documental aprobado"
+    },
+    {
+      "id": "NOTARIAL_FILING",
+      "label": "Radicación notarial"
+    },
+    {
+      "id": "DEED_SIGNING",
+      "label": "Firma de escritura"
+    },
+    {
+      "id": "REGISTRATION",
+      "label": "Registro"
+    },
+    {
+      "id": "COMPLETED",
+      "label": "Trámite finalizado"
+    }
+  ],
+  "decisionPoints": [
+    "Información suficiente",
+    "Decisión jurídica",
+    "Observaciones"
+  ],
+  "transitions": [
+    {
+      "from": "DIAGNOSIS",
+      "to": "DOCUMENTS_PENDING",
+      "event": "start_case",
+      "guard": "authenticated_and_authorized",
+      "guardImplementation": "pending"
+    },
+    {
+      "from": "DOCUMENTS_PENDING",
+      "to": "DOCUMENT_PROCESSING",
+      "event": "process_documents",
+      "guard": "required_sources_received",
+      "guardImplementation": "pending"
+    },
+    {
+      "from": "DOCUMENT_PROCESSING",
+      "to": "LEGAL_VALIDATION",
+      "event": "evaluate",
+      "guard": "extraction_available",
+      "guardImplementation": "pending"
+    },
+    {
+      "from": "LEGAL_VALIDATION",
+      "to": "DOCUMENTS_PENDING",
+      "event": "request_information",
+      "guard": "insufficient_evidence",
+      "guardImplementation": "pending"
+    },
+    {
+      "from": "LEGAL_VALIDATION",
+      "to": "DRAFT_GENERATION",
+      "event": "prepare_draft",
+      "guard": "sufficient_evidence",
+      "guardImplementation": "pending"
+    },
+    {
+      "from": "DRAFT_GENERATION",
+      "to": "LAWYER_REVIEW",
+      "event": "submit_for_review",
+      "guard": "draft_version_available",
+      "guardImplementation": "pending"
+    },
+    {
+      "from": "LAWYER_REVIEW",
+      "to": "DOCUMENTS_PENDING",
+      "event": "request_information",
+      "guard": "reviewer_authorized",
+      "guardImplementation": "pending"
+    },
+    {
+      "from": "LAWYER_REVIEW",
+      "to": "DRAFT_GENERATION",
+      "event": "request_correction",
+      "guard": "reviewer_authorized",
+      "guardImplementation": "pending"
+    },
+    {
+      "from": "LAWYER_REVIEW",
+      "to": "PERSONALIZED_ADVICE",
+      "event": "escalate",
+      "guard": "scope_and_cost_disclosed",
+      "guardImplementation": "pending"
+    },
+    {
+      "from": "LAWYER_REVIEW",
+      "to": "APPROVED_PACKAGE",
+      "event": "approve",
+      "guard": "reviewer_authorized_no_blockers_exact_revision",
+      "guardImplementation": "pending"
+    },
+    {
+      "from": "PERSONALIZED_ADVICE",
+      "to": "LAWYER_REVIEW",
+      "event": "resume_review",
+      "guard": "advice_outcome_recorded",
+      "guardImplementation": "pending"
+    },
+    {
+      "from": "APPROVED_PACKAGE",
+      "to": "NOTARIAL_FILING",
+      "event": "record_filing",
+      "guard": "current_approval_and_filing_evidence",
+      "guardImplementation": "pending"
+    },
+    {
+      "from": "NOTARIAL_FILING",
+      "to": "DRAFT_GENERATION",
+      "event": "record_observations",
+      "guard": "observations_recorded",
+      "guardImplementation": "pending"
+    },
+    {
+      "from": "NOTARIAL_FILING",
+      "to": "DEED_SIGNING",
+      "event": "record_signing",
+      "guard": "no_pending_observations_and_signing_evidence",
+      "guardImplementation": "pending"
+    },
+    {
+      "from": "DEED_SIGNING",
+      "to": "REGISTRATION",
+      "event": "record_registration_submission",
+      "guard": "signed_deed_and_submission_evidence",
+      "guardImplementation": "pending"
+    },
+    {
+      "from": "REGISTRATION",
+      "to": "COMPLETED",
+      "event": "close_case",
+      "guard": "registration_completion_evidence",
+      "guardImplementation": "pending"
+    }
+  ],
+  "materialChangePolicy": {
+    "preservePriorVersions": true,
+    "invalidateApprovalForNewRevision": true,
+    "requiresReevaluation": true
+  },
+  "documentStates": [
+    {
+      "id": "PENDING",
+      "label": "Pendiente"
+    },
+    {
+      "id": "RECEIVED",
+      "label": "Recibido"
+    },
+    {
+      "id": "PROCESSING",
+      "label": "En procesamiento"
+    },
+    {
+      "id": "PROCESSED",
+      "label": "Procesado"
+    },
+    {
+      "id": "CORRECTION_REQUIRED",
+      "label": "Requiere corrección"
+    },
+    {
+      "id": "VALIDATED",
+      "label": "Validado"
+    }
+  ],
+  "diagnostic": {
+    "anonymous": true,
+    "persistence": "session_memory_only",
+    "personalDocumentsAllowed": false,
+    "publicationStatus": "pending_legal_detail_review",
+    "unknownPolicy": "pending_confirmation_not_false",
+    "questions": [
+      {
+        "id": "role",
+        "label": "¿Estás comprando o vendiendo?",
+        "type": "enum",
+        "options": [
+          "buyer",
+          "seller"
+        ],
+        "visibleWhen": null,
+        "requiredInDiagnostic": null,
+        "legalDetailStatus": "pending"
+      },
+      {
+        "id": "propertyType",
+        "label": "¿Qué tipo de inmueble es?",
+        "type": "enum",
+        "options": [
+          "house",
+          "apartment",
+          "land",
+          "other",
+          "unknown"
+        ],
+        "visibleWhen": null,
+        "requiredInDiagnostic": null,
+        "legalDetailStatus": "pending"
+      },
+      {
+        "id": "horizontalProperty",
+        "label": "¿Está ubicado en un conjunto residencial?",
+        "type": "enum",
+        "options": [
+          "yes",
+          "no",
+          "unknown"
+        ],
+        "visibleWhen": null,
+        "requiredInDiagnostic": null,
+        "legalDetailStatus": "pending"
+      },
+      {
+        "id": "accessoryUnits",
+        "label": "¿La venta incluye parqueadero o depósito?",
+        "type": "enum",
+        "options": [
+          "yes",
+          "no",
+          "unknown"
+        ],
+        "visibleWhen": null,
+        "requiredInDiagnostic": null,
+        "legalDetailStatus": "pending"
+      },
+      {
+        "id": "soleOwner",
+        "label": "¿Eres el único propietario?",
+        "type": "enum",
+        "options": [
+          "yes",
+          "no",
+          "unknown"
+        ],
+        "visibleWhen": null,
+        "requiredInDiagnostic": null,
+        "legalDetailStatus": "pending"
+      },
+      {
+        "id": "familySituation",
+        "label": "¿Estás casado o tienes pareja permanente?",
+        "type": "enum",
+        "options": [
+          "yes",
+          "no",
+          "unknown"
+        ],
+        "visibleWhen": null,
+        "requiredInDiagnostic": null,
+        "legalDetailStatus": "pending"
+      },
+      {
+        "id": "partyAbroad",
+        "label": "¿Alguna de las partes vive fuera del país?",
+        "type": "enum",
+        "options": [
+          "yes",
+          "no",
+          "unknown"
+        ],
+        "visibleWhen": null,
+        "requiredInDiagnostic": null,
+        "legalDetailStatus": "pending"
+      },
+      {
+        "id": "paymentStatus",
+        "label": "¿Ya se pagó el inmueble?",
+        "type": "enum",
+        "options": [
+          "paid",
+          "partial",
+          "pending",
+          "unknown"
+        ],
+        "visibleWhen": null,
+        "requiredInDiagnostic": null,
+        "legalDetailStatus": "pending"
+      },
+      {
+        "id": "paymentMethod",
+        "label": "¿Cómo se realizó el pago?",
+        "type": "enum",
+        "options": [
+          "bank_transfer",
+          "cash",
+          "mixed",
+          "other",
+          "unknown"
+        ],
+        "visibleWhen": {
+          "field": "paymentStatus",
+          "operator": "in",
+          "value": [
+            "paid",
+            "partial"
+          ]
+        },
+        "requiredInDiagnostic": null,
+        "legalDetailStatus": "pending"
+      },
+      {
+        "id": "priorPromise",
+        "label": "¿Existe una promesa firmada?",
+        "type": "enum",
+        "options": [
+          "yes",
+          "no",
+          "unknown"
+        ],
+        "visibleWhen": null,
+        "requiredInDiagnostic": null,
+        "legalDetailStatus": "pending"
+      },
+      {
+        "id": "targetSigningDate",
+        "label": "¿Cuándo necesitan firmar?",
+        "type": "date_or_unknown",
+        "options": null,
+        "visibleWhen": null,
+        "requiredInDiagnostic": null,
+        "legalDetailStatus": "pending"
+      }
+    ],
+    "requirements": [
+      {
+        "id": "REQ-001",
+        "label": "Identificación de las partes",
+        "condition": null,
+        "rationale": "Identificar partes; obligatoriedad concreta y momento de captura requieren criterio jurídico.",
+        "mode": "orientation_only",
+        "legalMandatory": null,
+        "validityDays": null,
+        "legalDetailStatus": "pending"
+      },
+      {
+        "id": "REQ-002",
+        "label": "Certificado de tradición",
+        "condition": null,
+        "rationale": "Identificar inmueble, anotaciones y titulares.",
+        "mode": "orientation_only",
+        "legalMandatory": null,
+        "validityDays": null,
+        "legalDetailStatus": "pending"
+      },
+      {
+        "id": "REQ-003",
+        "label": "Títulos antecedentes y aclaraciones",
+        "condition": null,
+        "rationale": "Reconstruir cadena; no basta el nombre del archivo.",
+        "mode": "orientation_only",
+        "legalMandatory": null,
+        "validityDays": null,
+        "legalDetailStatus": "pending"
+      },
+      {
+        "id": "REQ-004",
+        "label": "Soportes municipales y prediales",
+        "condition": null,
+        "rationale": "Comparar datos fiscales y distinguir recibo de paz y salvo.",
+        "mode": "orientation_only",
+        "legalMandatory": null,
+        "validityDays": null,
+        "legalDetailStatus": "pending"
+      },
+      {
+        "id": "REQ-005",
+        "label": "Información REDAM",
+        "condition": null,
+        "rationale": "Revisar resultado y vigencia según criterio aplicable.",
+        "mode": "orientation_only",
+        "legalMandatory": null,
+        "validityDays": null,
+        "legalDetailStatus": "pending"
+      },
+      {
+        "id": "REQ-006",
+        "label": "Reglamento y soporte de propiedad horizontal",
+        "condition": {
+          "field": "horizontalProperty",
+          "operator": "equals",
+          "value": "yes"
+        },
+        "rationale": "Verificar régimen, unidades, áreas y coeficientes.",
+        "mode": "orientation_only",
+        "legalMandatory": null,
+        "validityDays": null,
+        "legalDetailStatus": "pending"
+      },
+      {
+        "id": "REQ-007",
+        "label": "Paz y salvo de administración",
+        "condition": {
+          "field": "horizontalProperty",
+          "operator": "equals",
+          "value": "yes"
+        },
+        "rationale": "Revisar unidad, conceptos y corte según criterio aprobado.",
+        "mode": "orientation_only",
+        "legalMandatory": null,
+        "validityDays": null,
+        "legalDetailStatus": "pending"
+      },
+      {
+        "id": "REQ-008",
+        "label": "Identificación de unidades accesorias",
+        "condition": {
+          "field": "accessoryUnits",
+          "operator": "equals",
+          "value": "yes"
+        },
+        "rationale": "Determinar si son independientes y si integran la venta.",
+        "mode": "orientation_only",
+        "legalMandatory": null,
+        "validityDays": null,
+        "legalDetailStatus": "pending"
+      },
+      {
+        "id": "REQ-009",
+        "label": "Promesa previa",
+        "condition": {
+          "field": "priorPromise",
+          "operator": "equals",
+          "value": "yes"
+        },
+        "rationale": "Revisar obligaciones asumidas.",
+        "mode": "orientation_only",
+        "legalMandatory": null,
+        "validityDays": null,
+        "legalDetailStatus": "pending"
+      },
+      {
+        "id": "REQ-010",
+        "label": "Soportes de pagos",
+        "condition": {
+          "field": "paymentStatus",
+          "operator": "in",
+          "value": [
+            "paid",
+            "partial"
+          ]
+        },
+        "rationale": "Conciliar declaraciones, abonos y saldo.",
+        "mode": "orientation_only",
+        "legalMandatory": null,
+        "validityDays": null,
+        "legalDetailStatus": "pending"
+      },
+      {
+        "id": "REQ-011",
+        "label": "Revisión de representación y poder",
+        "condition": {
+          "field": "partyAbroad",
+          "operator": "equals",
+          "value": "yes"
+        },
+        "rationale": "Confirmar comparecencia y suficiencia; residencia no prueba por sí sola necesidad de poder.",
+        "mode": "orientation_only",
+        "legalMandatory": null,
+        "validityDays": null,
+        "legalDetailStatus": "pending"
+      }
+    ],
+    "reviewSignals": [
+      {
+        "field": "soleOwner",
+        "values": [
+          "no",
+          "unknown"
+        ],
+        "action": "review_ownership_shares"
+      },
+      {
+        "field": "familySituation",
+        "values": [
+          "yes",
+          "unknown"
+        ],
+        "action": "review_current_and_historical_family_situation"
+      },
+      {
+        "field": "paymentStatus",
+        "values": [
+          "unknown"
+        ],
+        "action": "clarify_payment_status"
+      }
+    ]
+  },
+  "relatedCatalogs": {
+    "rules": "legal/rules/property-sale/v1.json",
+    "clauses": "legal/clauses/property-sale/v1.json"
+  },
+  "firstIncrement": "I1",
+  "notarySubmissionMode": "manual",
+  "blockedUntil": [
+    "approved_requirement_criteria_before_publication",
+    "security_gate_before_real_uploads",
+    "rule_and_clause_legal_approval_before_production",
+    "professional_review_when_service_requires_it"
+  ]
+}

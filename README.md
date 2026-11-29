@@ -1,41 +1,58 @@
 # LegalTech
 
-Base del MVP (TASK-001): Next.js App Router, TypeScript, Tailwind CSS, ESLint y Vitest. Página inicial en español; formularios y documentos se implementarán en tareas posteriores.
+Plataforma de gestión inteligente de trámites jurídicos. Primer flujo integral: **compraventa inmobiliaria en Colombia**. Línea base v1.0 aprobada por ambos fundadores el **29 de noviembre de 2026**.
 
-## Ejecutar en Windows
-Requiere Node.js 24 LTS y npm. Desde PowerShell:
+## Fuente de verdad
+
+Comenzar por [línea base v1.0](docs/product/product-baseline-v1.md): trazabilidad de los 18 puntos, cuatro niveles de servicio, responsables, métricas y distinción entre decisión aprobada, detalle pendiente, validación jurídica e implementación.
+
+| Documento | Propósito |
+| --- | --- |
+| [Caso anonimizado](docs/product/property-sale-case-study.md) | Patrones y escenarios sin datos de clientes |
+| [Flujo](docs/specs/property-sale-workflow.md) | Diagnóstico, requisitos, estados y formalización |
+| [Validaciones](docs/specs/legal-validation-engine.md) | Las 22 reglas y resolución de hallazgos |
+| [Inteligencia documental](docs/specs/document-intelligence.md) | Clasificación, extracción y evidencia |
+| [Revisión humana](docs/specs/human-in-the-loop.md) | Decisiones y aprobación versionada |
+| [Modelo de datos](docs/specs/case-data-model.md) | Las 11 entidades del expediente |
+| [Seguridad](docs/specs/security-and-privacy.md) | Acceso, privacidad y puerta para datos reales |
+| [Motor documental](docs/specs/document-engine.md) | Cláusulas, DOCX/PDF y paquete |
+| [Arquitectura](docs/architecture/system-architecture.md) | Monolito modular y registro de decisiones |
+| [Roadmap](docs/plans/property-sale-roadmap.md) | Siete incrementos y aceptación |
+| [Backlog](docs/plans/implementation-backlog.md) | Prioridades, dependencias y responsables |
+| [Primera tarea LT-I1-001](docs/specs/task-i1-001.md) | Contrato y motor de diagnóstico/checklist |
+| [Reporte de formalización](docs/plans/baseline-v1-report.md) | Inspección, discrepancias y verificaciones |
+
+Catálogos declarativos: [workflow](legal/workflows/property-sale/v1.json), [22 reglas](legal/rules/property-sale/v1.json), [17 familias de cláusulas](legal/clauses/property-sale/v1.json).
+Su alcance funcional está aprobado. La ejecución de producción está deshabilitada; los criterios y textos jurídicos requieren aprobación profesional sobre su versión exacta.
+
+## Estado real
+
+TASK-001 aporta Next.js App Router, TypeScript, Tailwind, ESLint, Vitest, página «En preparación» y módulos reservados catalog, form-engine, document-engine y entitlements. Todavía no hay formularios funcionales, autenticación, persistencia, cargas, IA, validaciones, exportación ni pagos. La misión actual incorpora documentación y configuraciones, sin habilitar nuevas funciones.
+
+La arquitectura aprobada incorpora PostgreSQL y archivos privados para expedientes autenticados; conserva diagnóstico inicial anónimo. La interfaz actual se preserva y se actualizará dentro de I1. No confundir capacidades futuras con código disponible.
+
+## Desarrollo
+
+Requiere Node.js 24 y npm según package.json. Ejecutar desde la raíz de este repositorio:
 
 ```powershell
-Set-Location 'D:\Documentos\Esteban\LegalTech'
 npm ci
 npm run dev
 ```
 
-Abrir http://localhost:3000. Detener con Ctrl+C. No se requieren claves ni variables de entorno.
+Abrir http://localhost:3000. Detener con Ctrl+C. El bootstrap no requiere credenciales ni variables de servicios externos.
 
-## Verificaciones
 ```powershell
 npm run lint
 npm test
 npm run typecheck
 npm run build
-npm start
 ```
 
-npm run test:watch mantiene Vitest activo. npm start sirve la compilación de producción tras build.
+Después de build, npm start sirve producción; npm run test:watch mantiene las pruebas activas. Consultar el reporte para resultados observados y limitaciones.
 
-## Estructura
-- src/app: rutas y página inicial.
-- src/modules/{catalog,form-engine,document-engine,entitlements}: límites del dominio.
-- src/components/{catalog,forms,documents}: presentación futura.
-- docs/product: contexto confirmado.
-- docs/specs: alcance de TASK-001.
-- docs/plans: arquitectura y reporte de verificación.
-- legal/templates: reserva técnica; ninguna plantilla jurídica aprobada.
+## Trabajo futuro
 
-No se implementaron pagos, autenticación, persistencia, formularios ni exportación PDF/DOCX. La página comunica que el servicio está en preparación.
+Leer AGENTS.md y la SPEC de la tarea antes de modificar código. Ingeniería construye; Laura define y aprueba criterios y contenido jurídico. El siguiente trabajo es LT-I1-001, dentro de I1. No adelantar I2–I7 ni usar documentos personales como fixtures.
 
-## Contexto entre ChatGPT y Codex
-Usar esta misma carpeta como carpeta principal del proyecto local. Versionar código, SPEC y PLAN en el mismo repositorio; adjuntar o referenciar esos documentos al planificar en ChatGPT. No asumir sincronización automática de todos los chats, archivos o instrucciones. Ver docs/product/context.md para el resumen recuperado del chat de origen.
-
-Los documentos legaltech_onepager.md y MVP_INCREMENTOS.md se preservaron sin cambios.
+legaltech_onepager.md y MVP_INCREMENTOS.md se conservan como históricos. Sus verticales, niveles y secuencia no sustituyen la línea base v1.0. Los documentos de TASK-001 describen una entrega histórica. No volver a elegir primer flujo, stack, persistencia, niveles ni las 22 reglas.

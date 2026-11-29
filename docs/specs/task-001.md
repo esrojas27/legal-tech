@@ -1,5 +1,7 @@
 # TASK-001 — Inicialización
 
+> Alcance histórico preservado. Sus exclusiones aplican a TASK-001, no a toda la plataforma. La siguiente tarea es [LT-I1-001](task-i1-001.md), conforme a [la línea base v1.0](../product/product-baseline-v1.md).
+
 ## Alcance aprobado
 Next.js App Router, TypeScript estricto, Tailwind CSS, ESLint, Vitest, página inicial y estructura de monolito modular.
 

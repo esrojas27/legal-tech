@@ -1,0 +1,782 @@
+{
+  "schemaVersion": "1.0.0",
+  "version": "1.0.0",
+  "baselineVersion": "1.0",
+  "approvedProductDate": "2026-11-29",
+  "jurisdiction": "CO",
+  "functionalStatus": "approved",
+  "technicalStatus": "specified_not_implemented",
+  "legalApproval": {
+    "status": "pending",
+    "approvedBy": null,
+    "approvedAt": null,
+    "artifactHash": null
+  },
+  "execution": {
+    "enabled": false,
+    "productionReady": false
+  },
+  "source": {
+    "baseline": "docs/product/product-baseline-v1.md",
+    "proposalMessageId": "c28b83de-a19c-4aff-9767-5d0d65308b24",
+    "approvalDate": "2026-11-29",
+    "baselinePoints": [
+      "B03",
+      "B04"
+    ]
+  },
+  "id": "property-sale-rules",
+  "expectedRuleCount": 22,
+  "defaultMissingEvidenceResult": "INSUFFICIENT_EVIDENCE",
+  "unknownSeverityPolicy": "requires_legal_review",
+  "rules": [
+    {
+      "id": "VAL-001",
+      "version": "1.0.0",
+      "name": "Coincidencia de identificación entre documentos",
+      "purpose": "Evitar errores en las partes",
+      "functionalStatus": "approved",
+      "requiredFactGroups": [
+        "party_identity",
+        "identity_evidence"
+      ],
+      "factMappingStatus": "technical_derivation",
+      "criteria": null,
+      "applicability": null,
+      "severity": null,
+      "legalBasis": [],
+      "legalApproval": {
+        "status": "pending",
+        "approvedBy": null,
+        "approvedAt": null,
+        "artifactHash": null
+      },
+      "execution": {
+        "enabled": false
+      },
+      "requiresLegalApproval": true,
+      "testCases": [],
+      "validationRequirements": [
+        "criteria_and_applicability",
+        "verified_legal_basis",
+        "severity_and_resolution",
+        "positive_negative_and_missing_evidence_cases",
+        "professional_approval_of_exact_version"
+      ]
+    },
+    {
+      "id": "VAL-002",
+      "version": "1.0.0",
+      "name": "Coincidencia de matrícula inmobiliaria",
+      "purpose": "Evitar documentos de otro inmueble",
+      "functionalStatus": "approved",
+      "requiredFactGroups": [
+        "property_identifiers",
+        "document_identifiers"
+      ],
+      "factMappingStatus": "technical_derivation",
+      "criteria": null,
+      "applicability": null,
+      "severity": null,
+      "legalBasis": [],
+      "legalApproval": {
+        "status": "pending",
+        "approvedBy": null,
+        "approvedAt": null,
+        "artifactHash": null
+      },
+      "execution": {
+        "enabled": false
+      },
+      "requiresLegalApproval": true,
+      "testCases": [],
+      "validationRequirements": [
+        "criteria_and_applicability",
+        "verified_legal_basis",
+        "severity_and_resolution",
+        "positive_negative_and_missing_evidence_cases",
+        "professional_approval_of_exact_version"
+      ]
+    },
+    {
+      "id": "VAL-003",
+      "version": "1.0.0",
+      "name": "Reconstrucción de titularidad y porcentajes",
+      "purpose": "Determinar la participación que puede transferirse",
+      "functionalStatus": "approved",
+      "requiredFactGroups": [
+        "registry_events",
+        "ownership_shares"
+      ],
+      "factMappingStatus": "technical_derivation",
+      "criteria": null,
+      "applicability": null,
+      "severity": null,
+      "legalBasis": [],
+      "legalApproval": {
+        "status": "pending",
+        "approvedBy": null,
+        "approvedAt": null,
+        "artifactHash": null
+      },
+      "execution": {
+        "enabled": false
+      },
+      "requiresLegalApproval": true,
+      "testCases": [],
+      "validationRequirements": [
+        "criteria_and_applicability",
+        "verified_legal_basis",
+        "severity_and_resolution",
+        "positive_negative_and_missing_evidence_cases",
+        "professional_approval_of_exact_version"
+      ]
+    },
+    {
+      "id": "VAL-004",
+      "version": "1.0.0",
+      "name": "Detección de embargos",
+      "purpose": "Identificar medidas cautelares",
+      "functionalStatus": "approved",
+      "requiredFactGroups": [
+        "registry_annotations"
+      ],
+      "factMappingStatus": "technical_derivation",
+      "criteria": null,
+      "applicability": null,
+      "severity": null,
+      "legalBasis": [],
+      "legalApproval": {
+        "status": "pending",
+        "approvedBy": null,
+        "approvedAt": null,
+        "artifactHash": null
+      },
+      "execution": {
+        "enabled": false
+      },
+      "requiresLegalApproval": true,
+      "testCases": [],
+      "validationRequirements": [
+        "criteria_and_applicability",
+        "verified_legal_basis",
+        "severity_and_resolution",
+        "positive_negative_and_missing_evidence_cases",
+        "professional_approval_of_exact_version"
+      ]
+    },
+    {
+      "id": "VAL-005",
+      "version": "1.0.0",
+      "name": "Asociación de cancelaciones con anotaciones anteriores",
+      "purpose": "No confundir un embargo cancelado con uno vigente",
+      "functionalStatus": "approved",
+      "requiredFactGroups": [
+        "registry_annotations",
+        "cancellation_links"
+      ],
+      "factMappingStatus": "technical_derivation",
+      "criteria": null,
+      "applicability": null,
+      "severity": null,
+      "legalBasis": [],
+      "legalApproval": {
+        "status": "pending",
+        "approvedBy": null,
+        "approvedAt": null,
+        "artifactHash": null
+      },
+      "execution": {
+        "enabled": false
+      },
+      "requiresLegalApproval": true,
+      "testCases": [],
+      "validationRequirements": [
+        "criteria_and_applicability",
+        "verified_legal_basis",
+        "severity_and_resolution",
+        "positive_negative_and_missing_evidence_cases",
+        "professional_approval_of_exact_version"
+      ]
+    },
+    {
+      "id": "VAL-006",
+      "version": "1.0.0",
+      "name": "Detección de hipotecas y otras limitaciones",
+      "purpose": "Identificar restricciones",
+      "functionalStatus": "approved",
+      "requiredFactGroups": [
+        "registry_annotations",
+        "limitations"
+      ],
+      "factMappingStatus": "technical_derivation",
+      "criteria": null,
+      "applicability": null,
+      "severity": null,
+      "legalBasis": [],
+      "legalApproval": {
+        "status": "pending",
+        "approvedBy": null,
+        "approvedAt": null,
+        "artifactHash": null
+      },
+      "execution": {
+        "enabled": false
+      },
+      "requiresLegalApproval": true,
+      "testCases": [],
+      "validationRequirements": [
+        "criteria_and_applicability",
+        "verified_legal_basis",
+        "severity_and_resolution",
+        "positive_negative_and_missing_evidence_cases",
+        "professional_approval_of_exact_version"
+      ]
+    },
+    {
+      "id": "VAL-007",
+      "version": "1.0.0",
+      "name": "Comparación de áreas",
+      "purpose": "Diferencias entre catastro y registro",
+      "functionalStatus": "approved",
+      "requiredFactGroups": [
+        "property_areas",
+        "area_units"
+      ],
+      "factMappingStatus": "technical_derivation",
+      "criteria": null,
+      "applicability": null,
+      "severity": null,
+      "legalBasis": [],
+      "legalApproval": {
+        "status": "pending",
+        "approvedBy": null,
+        "approvedAt": null,
+        "artifactHash": null
+      },
+      "execution": {
+        "enabled": false
+      },
+      "requiresLegalApproval": true,
+      "testCases": [],
+      "validationRequirements": [
+        "criteria_and_applicability",
+        "verified_legal_basis",
+        "severity_and_resolution",
+        "positive_negative_and_missing_evidence_cases",
+        "professional_approval_of_exact_version"
+      ]
+    },
+    {
+      "id": "VAL-008",
+      "version": "1.0.0",
+      "name": "Comparación de linderos",
+      "purpose": "Verificar delimitación del inmueble",
+      "functionalStatus": "approved",
+      "requiredFactGroups": [
+        "boundaries"
+      ],
+      "factMappingStatus": "technical_derivation",
+      "criteria": null,
+      "applicability": null,
+      "severity": null,
+      "legalBasis": [],
+      "legalApproval": {
+        "status": "pending",
+        "approvedBy": null,
+        "approvedAt": null,
+        "artifactHash": null
+      },
+      "execution": {
+        "enabled": false
+      },
+      "requiresLegalApproval": true,
+      "testCases": [],
+      "validationRequirements": [
+        "criteria_and_applicability",
+        "verified_legal_basis",
+        "severity_and_resolution",
+        "positive_negative_and_missing_evidence_cases",
+        "professional_approval_of_exact_version"
+      ]
+    },
+    {
+      "id": "VAL-009",
+      "version": "1.0.0",
+      "name": "Comparación de referencias catastrales",
+      "purpose": "Detectar inconsistencias de identificación",
+      "functionalStatus": "approved",
+      "requiredFactGroups": [
+        "cadastral_references"
+      ],
+      "factMappingStatus": "technical_derivation",
+      "criteria": null,
+      "applicability": null,
+      "severity": null,
+      "legalBasis": [],
+      "legalApproval": {
+        "status": "pending",
+        "approvedBy": null,
+        "approvedAt": null,
+        "artifactHash": null
+      },
+      "execution": {
+        "enabled": false
+      },
+      "requiresLegalApproval": true,
+      "testCases": [],
+      "validationRequirements": [
+        "criteria_and_applicability",
+        "verified_legal_basis",
+        "severity_and_resolution",
+        "positive_negative_and_missing_evidence_cases",
+        "professional_approval_of_exact_version"
+      ]
+    },
+    {
+      "id": "VAL-010",
+      "version": "1.0.0",
+      "name": "Comparación de coeficientes de copropiedad",
+      "purpose": "Diferencias en propiedad horizontal",
+      "functionalStatus": "approved",
+      "requiredFactGroups": [
+        "ownership_coefficients",
+        "amending_documents"
+      ],
+      "factMappingStatus": "technical_derivation",
+      "criteria": null,
+      "applicability": null,
+      "severity": null,
+      "legalBasis": [],
+      "legalApproval": {
+        "status": "pending",
+        "approvedBy": null,
+        "approvedAt": null,
+        "artifactHash": null
+      },
+      "execution": {
+        "enabled": false
+      },
+      "requiresLegalApproval": true,
+      "testCases": [],
+      "validationRequirements": [
+        "criteria_and_applicability",
+        "verified_legal_basis",
+        "severity_and_resolution",
+        "positive_negative_and_missing_evidence_cases",
+        "professional_approval_of_exact_version"
+      ]
+    },
+    {
+      "id": "VAL-011",
+      "version": "1.0.0",
+      "name": "Identificación de unidades independientes",
+      "purpose": "Exclusión del parqueadero",
+      "functionalStatus": "approved",
+      "requiredFactGroups": [
+        "property_units",
+        "sale_scope"
+      ],
+      "factMappingStatus": "technical_derivation",
+      "criteria": null,
+      "applicability": null,
+      "severity": null,
+      "legalBasis": [],
+      "legalApproval": {
+        "status": "pending",
+        "approvedBy": null,
+        "approvedAt": null,
+        "artifactHash": null
+      },
+      "execution": {
+        "enabled": false
+      },
+      "requiresLegalApproval": true,
+      "testCases": [],
+      "validationRequirements": [
+        "criteria_and_applicability",
+        "verified_legal_basis",
+        "severity_and_resolution",
+        "positive_negative_and_missing_evidence_cases",
+        "professional_approval_of_exact_version"
+      ]
+    },
+    {
+      "id": "VAL-012",
+      "version": "1.0.0",
+      "name": "Validación de vigencia documental",
+      "purpose": "Certificados y paz y salvos",
+      "functionalStatus": "approved",
+      "requiredFactGroups": [
+        "issue_dates",
+        "expiry_dates",
+        "evaluation_date",
+        "approved_validity_policy"
+      ],
+      "factMappingStatus": "technical_derivation",
+      "criteria": null,
+      "applicability": null,
+      "severity": null,
+      "legalBasis": [],
+      "legalApproval": {
+        "status": "pending",
+        "approvedBy": null,
+        "approvedAt": null,
+        "artifactHash": null
+      },
+      "execution": {
+        "enabled": false
+      },
+      "requiresLegalApproval": true,
+      "testCases": [],
+      "validationRequirements": [
+        "criteria_and_applicability",
+        "verified_legal_basis",
+        "severity_and_resolution",
+        "positive_negative_and_missing_evidence_cases",
+        "professional_approval_of_exact_version"
+      ]
+    },
+    {
+      "id": "VAL-013",
+      "version": "1.0.0",
+      "name": "Verificación del resultado REDAM",
+      "purpose": "Identificar situaciones que requieran revisión",
+      "functionalStatus": "approved",
+      "requiredFactGroups": [
+        "redam_result",
+        "queried_identity",
+        "certificate_dates"
+      ],
+      "factMappingStatus": "technical_derivation",
+      "criteria": null,
+      "applicability": null,
+      "severity": null,
+      "legalBasis": [],
+      "legalApproval": {
+        "status": "pending",
+        "approvedBy": null,
+        "approvedAt": null,
+        "artifactHash": null
+      },
+      "execution": {
+        "enabled": false
+      },
+      "requiresLegalApproval": true,
+      "testCases": [],
+      "validationRequirements": [
+        "criteria_and_applicability",
+        "verified_legal_basis",
+        "severity_and_resolution",
+        "positive_negative_and_missing_evidence_cases",
+        "professional_approval_of_exact_version"
+      ]
+    },
+    {
+      "id": "VAL-014",
+      "version": "1.0.0",
+      "name": "Diferenciación entre recibo y paz y salvo",
+      "purpose": "Evitar documentos insuficientes",
+      "functionalStatus": "approved",
+      "requiredFactGroups": [
+        "document_classification",
+        "tax_clearance_evidence"
+      ],
+      "factMappingStatus": "technical_derivation",
+      "criteria": null,
+      "applicability": null,
+      "severity": null,
+      "legalBasis": [],
+      "legalApproval": {
+        "status": "pending",
+        "approvedBy": null,
+        "approvedAt": null,
+        "artifactHash": null
+      },
+      "execution": {
+        "enabled": false
+      },
+      "requiresLegalApproval": true,
+      "testCases": [],
+      "validationRequirements": [
+        "criteria_and_applicability",
+        "verified_legal_basis",
+        "severity_and_resolution",
+        "positive_negative_and_missing_evidence_cases",
+        "professional_approval_of_exact_version"
+      ]
+    },
+    {
+      "id": "VAL-015",
+      "version": "1.0.0",
+      "name": "Análisis de situación familiar actual e histórica",
+      "purpose": "Afectación y posibles derechos pendientes",
+      "functionalStatus": "approved",
+      "requiredFactGroups": [
+        "declared_family_situation",
+        "historical_title_evidence"
+      ],
+      "factMappingStatus": "technical_derivation",
+      "criteria": null,
+      "applicability": null,
+      "severity": null,
+      "legalBasis": [],
+      "legalApproval": {
+        "status": "pending",
+        "approvedBy": null,
+        "approvedAt": null,
+        "artifactHash": null
+      },
+      "execution": {
+        "enabled": false
+      },
+      "requiresLegalApproval": true,
+      "testCases": [],
+      "validationRequirements": [
+        "criteria_and_applicability",
+        "verified_legal_basis",
+        "severity_and_resolution",
+        "positive_negative_and_missing_evidence_cases",
+        "professional_approval_of_exact_version"
+      ]
+    },
+    {
+      "id": "VAL-016",
+      "version": "1.0.0",
+      "name": "Comparación del precio declarado y pagado",
+      "purpose": "Evitar declaraciones inconsistentes",
+      "functionalStatus": "approved",
+      "requiredFactGroups": [
+        "declared_price",
+        "payments"
+      ],
+      "factMappingStatus": "technical_derivation",
+      "criteria": null,
+      "applicability": null,
+      "severity": null,
+      "legalBasis": [],
+      "legalApproval": {
+        "status": "pending",
+        "approvedBy": null,
+        "approvedAt": null,
+        "artifactHash": null
+      },
+      "execution": {
+        "enabled": false
+      },
+      "requiresLegalApproval": true,
+      "testCases": [],
+      "validationRequirements": [
+        "criteria_and_applicability",
+        "verified_legal_basis",
+        "severity_and_resolution",
+        "positive_negative_and_missing_evidence_cases",
+        "professional_approval_of_exact_version"
+      ]
+    },
+    {
+      "id": "VAL-017",
+      "version": "1.0.0",
+      "name": "Validación de abonos y saldo pendiente",
+      "purpose": "Generar cláusulas de pago correctas",
+      "functionalStatus": "approved",
+      "requiredFactGroups": [
+        "price",
+        "payments",
+        "balance"
+      ],
+      "factMappingStatus": "technical_derivation",
+      "criteria": null,
+      "applicability": null,
+      "severity": null,
+      "legalBasis": [],
+      "legalApproval": {
+        "status": "pending",
+        "approvedBy": null,
+        "approvedAt": null,
+        "artifactHash": null
+      },
+      "execution": {
+        "enabled": false
+      },
+      "requiresLegalApproval": true,
+      "testCases": [],
+      "validationRequirements": [
+        "criteria_and_applicability",
+        "verified_legal_basis",
+        "severity_and_resolution",
+        "positive_negative_and_missing_evidence_cases",
+        "professional_approval_of_exact_version"
+      ]
+    },
+    {
+      "id": "VAL-018",
+      "version": "1.0.0",
+      "name": "Detección de comprador residente en el exterior",
+      "purpose": "Activar flujo de representación",
+      "functionalStatus": "approved",
+      "requiredFactGroups": [
+        "party_residence",
+        "appearance_plan"
+      ],
+      "factMappingStatus": "technical_derivation",
+      "criteria": null,
+      "applicability": null,
+      "severity": null,
+      "legalBasis": [],
+      "legalApproval": {
+        "status": "pending",
+        "approvedBy": null,
+        "approvedAt": null,
+        "artifactHash": null
+      },
+      "execution": {
+        "enabled": false
+      },
+      "requiresLegalApproval": true,
+      "testCases": [],
+      "validationRequirements": [
+        "criteria_and_applicability",
+        "verified_legal_basis",
+        "severity_and_resolution",
+        "positive_negative_and_missing_evidence_cases",
+        "professional_approval_of_exact_version"
+      ]
+    },
+    {
+      "id": "VAL-019",
+      "version": "1.0.0",
+      "name": "Detección de condición VIS/VIP",
+      "purpose": "Evaluar posibles beneficios",
+      "functionalStatus": "approved",
+      "requiredFactGroups": [
+        "property_vis_vip_evidence"
+      ],
+      "factMappingStatus": "technical_derivation",
+      "criteria": null,
+      "applicability": null,
+      "severity": null,
+      "legalBasis": [],
+      "legalApproval": {
+        "status": "pending",
+        "approvedBy": null,
+        "approvedAt": null,
+        "artifactHash": null
+      },
+      "execution": {
+        "enabled": false
+      },
+      "requiresLegalApproval": true,
+      "testCases": [],
+      "validationRequirements": [
+        "criteria_and_applicability",
+        "verified_legal_basis",
+        "severity_and_resolution",
+        "positive_negative_and_missing_evidence_cases",
+        "professional_approval_of_exact_version"
+      ]
+    },
+    {
+      "id": "VAL-020",
+      "version": "1.0.0",
+      "name": "Validación de coherencia entre cláusulas",
+      "purpose": "Eliminar contradicciones documentales",
+      "functionalStatus": "approved",
+      "requiredFactGroups": [
+        "selected_clauses",
+        "case_facts"
+      ],
+      "factMappingStatus": "technical_derivation",
+      "criteria": null,
+      "applicability": null,
+      "severity": null,
+      "legalBasis": [],
+      "legalApproval": {
+        "status": "pending",
+        "approvedBy": null,
+        "approvedAt": null,
+        "artifactHash": null
+      },
+      "execution": {
+        "enabled": false
+      },
+      "requiresLegalApproval": true,
+      "testCases": [],
+      "validationRequirements": [
+        "criteria_and_applicability",
+        "verified_legal_basis",
+        "severity_and_resolution",
+        "positive_negative_and_missing_evidence_cases",
+        "professional_approval_of_exact_version"
+      ]
+    },
+    {
+      "id": "VAL-021",
+      "version": "1.0.0",
+      "name": "Detección de promesas previas firmadas",
+      "purpose": "Identificar obligaciones contractuales",
+      "functionalStatus": "approved",
+      "requiredFactGroups": [
+        "prior_promise_declaration",
+        "promise_document"
+      ],
+      "factMappingStatus": "technical_derivation",
+      "criteria": null,
+      "applicability": null,
+      "severity": null,
+      "legalBasis": [],
+      "legalApproval": {
+        "status": "pending",
+        "approvedBy": null,
+        "approvedAt": null,
+        "artifactHash": null
+      },
+      "execution": {
+        "enabled": false
+      },
+      "requiresLegalApproval": true,
+      "testCases": [],
+      "validationRequirements": [
+        "criteria_and_applicability",
+        "verified_legal_basis",
+        "severity_and_resolution",
+        "positive_negative_and_missing_evidence_cases",
+        "professional_approval_of_exact_version"
+      ]
+    },
+    {
+      "id": "VAL-022",
+      "version": "1.0.0",
+      "name": "Verificación de posibles poderes y facultades",
+      "purpose": "Determinar suficiencia de representación",
+      "functionalStatus": "approved",
+      "requiredFactGroups": [
+        "powers",
+        "representation_faculties"
+      ],
+      "factMappingStatus": "technical_derivation",
+      "criteria": null,
+      "applicability": null,
+      "severity": null,
+      "legalBasis": [],
+      "legalApproval": {
+        "status": "pending",
+        "approvedBy": null,
+        "approvedAt": null,
+        "artifactHash": null
+      },
+      "execution": {
+        "enabled": false
+      },
+      "requiresLegalApproval": true,
+      "testCases": [],
+      "validationRequirements": [
+        "criteria_and_applicability",
+        "verified_legal_basis",
+        "severity_and_resolution",
+        "positive_negative_and_missing_evidence_cases",
+        "professional_approval_of_exact_version"
+      ]
+    }
+  ]
+}
